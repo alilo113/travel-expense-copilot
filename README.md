@@ -19,15 +19,9 @@ travel-expense-copilot/
 |-- src/
 |   |-- agent.py          # Creates and runs the LangChain expense agent
 |   |-- tools.py          # Flight, hotel, and policy tools
-|   `-- agents/
-|       |-- finance.py    # Reserved for finance agent logic
-|       |-- planner.py    # Reserved for planning agent logic
-|       `-- researcher.py # Reserved for research agent logic
 |-- .gitignore
 `-- README.md
 ```
-
-The `src/agents` modules are currently placeholders.
 
 ## Requirements
 
